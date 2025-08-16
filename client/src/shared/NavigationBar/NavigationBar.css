@@ -1,0 +1,32 @@
+.NavigationBar {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); 
+    text-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.NavText {
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: .3rem;
+    border-radius: 15%;
+}
+
+
+.NavTextHome {
+    color: var(--yellow)
+}
+
+.NavTextDefault {
+    color: var(--green)
+}
+
+.NavTextHome:hover {
+    color: var(--yellow-dark);
+}
+
+.NavTextDefault:hover {
+    color: var(--green-dark);
+}
+
+.navbar-nav .dropdown-menu {
+    position: absolute !important;
+}

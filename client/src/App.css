@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Jua&display=swap');
+
+
+:root {
+    --yellow: rgba(225, 188, 41);
+    --yellow-dark: rgb(194, 165, 51);
+    --green: rgba(6, 108, 108);
+    --green-dark: rgb(14, 88, 88);
+    --green-light: rgb(208, 221, 216);
+}
+
+body{
+    font-family: "Jua", sans-serif;
+}
+
+.text-yellow {
+    color: var(--yellow);
+}
+
+.text-green {
+    color: var(--green);
+}
+
+
+/* custom bootstrap */
+.btn-primary {
+    border: none;
+    border-radius: 999px;
+    --bs-btn-bg: var(--yellow);
+    --bs-btn-hover-bg: var(--yellow-dark);
+    --bs-btn-disabled-bg: var(--yellow-dark);
+    --bs-btn-active-bg: var(--yellow-dark);
+}
+
+.dropdown-menu {
+    --bs-dropdown-link-color: var(--green);
+    --bs-dropdown-link-hover-color: var(--green);
+    --bs-dropdown-link-active-color: var(--green-dark);
+    --bs-dropdown-link-active-bg: var(--green-light);
+}

@@ -1,0 +1,18 @@
+
+@import "bootstrap/scss/functions";
+@import "bootstrap/scss/variables";
+@import "bootstrap/scss/mixins";
+
+
+$custom-colors: (
+    "primary": red,
+    "color1": rgb(19,25,33),
+    "color2": rgb(212,212,212,212),
+    "color3": #FEBD69,
+    "color4": rgb(21, 70, 40),
+);
+
+
+$theme-colors: map-merge($theme-colors, $custom-colors);
+
+@import 'bootstrap/scss/bootstrap';

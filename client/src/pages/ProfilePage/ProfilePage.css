@@ -1,0 +1,22 @@
+.WrapGameCard {
+    margin: .5rem;
+    border-radius: 10px;
+    padding-bottom: 1rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.WrapGameCard .GameCard {
+    margin: auto;
+
+}
+
+.WrapGameCard-title {
+    text-align: center;
+    color: white;
+    margin: 0;
+    padding-top: .5rem;
+    /* background-color: rgb(255, 0, 0, .5); */
+    border-top-right-radius: inherit;
+    border-top-left-radius: inherit;
+}

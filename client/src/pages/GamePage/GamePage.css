@@ -1,0 +1,26 @@
+.dropzone {
+    position: relative;
+    min-width: 1rem;
+}
+
+.dropzone:hover {
+    min-width: 4rem;
+}
+
+.dropzone button {
+    border: none;
+    background-color: transparent;
+    width: inherit;
+    position: absolute;
+    top: 50%;
+    translate: 0 -50%;
+}
+
+.dropzone img {
+    width: 100%;
+}
+
+.dropzone img:active {
+    transform: scale(.8);
+}
+

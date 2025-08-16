@@ -1,0 +1,6 @@
+.backgroundHome{
+    background-color: var(--green);
+}
+.backgroundDefault{
+    background-color: var(--green-light);
+}
